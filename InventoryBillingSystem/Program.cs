@@ -1,9 +1,18 @@
-﻿
-using InventoryBillingSystem.Main_Menu;
+﻿using System;
+using System.Windows.Forms;
 
+namespace InventoryBillingSystem.Winforms
+{
+    internal static class Program
+    {
+        [STAThread]
+        static void Main()
+        {
+            Application.EnableVisualStyles();
 
+            Application.SetCompatibleTextRenderingDefault(false);
 
-MainMenuUI mainMenu = new MainMenuUI();
-
-mainMenu.ShowMainMenu();
-
+            Application.Run(new LoginForm());
+        }
+    }
+}

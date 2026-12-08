@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("InventoryBillingSystem")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f35437cfd855c4383fccc59515dd5b187314ed71")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+245a59829d9175b030f4cfbd06ea27a9567356bb")]
 [assembly: System.Reflection.AssemblyProductAttribute("InventoryBillingSystem")]
 [assembly: System.Reflection.AssemblyTitleAttribute("InventoryBillingSystem")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -7,66 +7,68 @@ namespace InventoryBillingSystem.Product
 {
     internal class ProductService
     {
-        private List<ProductModel> products = new List<ProductModel>();
+        
         private ProductRepository repository = new ProductRepository();
 
-        public void LoadProducts()
+      
+        public bool AddProduct(ProductModel product)
         {
-            products = repository.LoadProducts();
+           if(product == null)
+            {
+                return false;
+            }
+           if(
+                product.ProductName == "" || product.ProductCtg == "" || product.ProductPrice <= 0 ||product.ProductQty<= 0)
+            {
+                return false;
+            }
+           repository.AddProduct(product);
+            return true;
         }
-
-        public void AddProduct(ProductModel product)
-        {
-            products.Add(product);
-            repository.SaveProducts(product);
-        }
+         
 
         public List<ProductModel> ViewProducts()
         {
-            return products;
+            return repository.GetAllProducts();
         }
 
-        // Search product
-        public ProductModel SearchProduct(List<ProductModel> products, string productName)
+       
+        public ProductModel SearchProduct(string productName)
         {
-            foreach (ProductModel p in products)
-            {
-                if (p.ProductName == productName)
-                {
-                    return p;
-                }
-            }
 
-            return null;
+            if (productName == "")
+            {
+                return null; 
+            }
+            return repository.SearchProduct(productName);
         }
 
         // Update product price and quantity
-        public bool UpdateProduct(string productName, int newPrice, int newQty)
+        public bool UpdateProduct(ProductModel updatedProduct)
         {
-            ProductModel product = SearchProduct(products, productName);
-
-            if (product == null)
+            if (updatedProduct == null )
             {
                 return false;
             }
-
-            if (newPrice <= 0 || newQty <= 0)
+            if (updatedProduct.ProductId <= 0 || updatedProduct.ProductName == "" || updatedProduct.ProductPrice <= 0 || updatedProduct.ProductQty < 0 || updatedProduct.ProductCtg == "")
             {
                 return false;
             }
-
-            product.ProductPrice = newPrice;
-            product.ProductQty = newQty;
-
-            repository.SaveAllProducts(products);
-
-            return true;
+           return repository.UpdateProduct(updatedProduct);
         }
-
-        // Update stock
-        public bool UpdateStock(string productName, int quantityChange)
+ 
+        public bool UpdateStock(int productId, int quantityChange)
         {
-            ProductModel product = SearchProduct(products, productName);
+            List<ProductModel> products = repository.GetAllProducts();
+            ProductModel product = null;
+            foreach (ProductModel p in products)
+            {
+                if(p.ProductId == productId)
+                {
+                    product  = p;
+                    break;
+                }
+            }
 
             if (product == null)
             {
@@ -81,71 +83,69 @@ namespace InventoryBillingSystem.Product
             }
 
             product.ProductQty = newQty;
-            repository.SaveAllProducts(products);
+            return repository.UpdateProduct(product);
 
-            return true;
+         
         }
 
         // Delete product
-        public bool DeleteProduct(string productName)
+        public bool DeleteProduct(int productId)
         {
-            ProductModel product = SearchProduct(products, productName);
+           
 
-            if (product == null)
+            if (productId <= 0)
             {
                 return false;
             }
-
-            products.Remove(product);
-            repository.SaveAllProducts(products);
-
-            return true;
+            return repository.DeleteProduct(productId);
         }
-       //NameSearch
-        public List<ProductModel> NameSearch(char n)
-        {
-            List < ProductModel> result = new List<ProductModel>();
-            foreach(ProductModel product in products)
-            {
-                for( int i = 0;int < product.ProductName.Length;i++)
-                    if (product.ProductName[i] == n)
-                {
-                         result.Add(product);
-                }
-            }
-            return result;
+        //NameSearch
 
-        }
-        //Numeric Range
-        public List<ProductModel> NumericRange(int  max, int  min) 
-        { 
-            List <ProductModel> range = new List<ProductModel>();
-            foreach (ProductModel product in products)
-            {
-                if(product.ProductPrice > min &&  product.ProductPrice < max )
-                {
-                    range.Add(product);
-                }
-                return range;
-            }
-        }
-        public  List<ProductModel> CategoryMatch(string c ) {
-            List<ProductModel> CtgFilter = new List<ProductModel>();
-            
-            foreach (ProductModel product in products)
-            {
-                for(int i = 0; i < product.ProductCategory.Length; i++) { }
-               if(product.ProductCategory[i] == c)
-                {
-                    CtgFilter.Add(product);
-                    
-                }
-            }
-           
-            
-        }
 
-         
+        //public List<ProductModel> NameSearch(char n)
+        //{
+        //    List < ProductModel> result = new List<ProductModel>();
+        //    foreach(ProductModel product in products)
+        //    {
+        //        for( int i = 0;int < product.ProductName.Length;i++)
+        //            if (product.ProductName[i] == n)
+        //        {
+        //                 result.Add(product);
+        //        }
+        //    }
+        //    return result;
+
+        //}
+        ////Numeric Range
+        //public List<ProductModel> NumericRange(int  max, int  min) 
+        //{ 
+        //    List <ProductModel> range = new List<ProductModel>();
+        //    foreach (ProductModel product in products)
+        //    {
+        //        if(product.ProductPrice > min &&  product.ProductPrice < max )
+        //        {
+        //            range.Add(product);
+        //        }
+        //        return range;
+        //    }
+        //}
+        //public  List<ProductModel> CategoryMatch(string c ) {
+        //    List<ProductModel> CtgFilter = new List<ProductModel>();
+
+        //    foreach (ProductModel product in products)
+        //    {
+        //        for(int i = 0; i < product.ProductCategory.Length; i++) { }
+        //       if(product.ProductCategory[i] == c)
+        //        {
+        //            CtgFilter.Add(product);
+
+        //        }
+        //    }
+
+
+        //}
+
+
 
 
 

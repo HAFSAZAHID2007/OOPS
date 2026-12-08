@@ -1,20 +1,22 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Security.Cryptography.X509Certificates;
 using System.Text;
 
 namespace InventoryBillingSystem.Product
 {
     public class ProductModel
     {
+        private int productId;
         private string productName;
         private int productPrice;
         private int productQty;
-        private string productCategory;
-
-        public string ProductCategory
+        private string productCtg;
+        
+        public int ProductId
         {
-            get { return productCategory; }
-            set { productCategory = value; }
+            get { return productId; }
+            set { productId = value; }
         }
         public string ProductName
         {
@@ -39,12 +41,21 @@ namespace InventoryBillingSystem.Product
 
             set { productQty = value; }
         }
+        public string ProductCtg
+        {
+            get { return productCtg; }
+            set {  productCtg = value; }
+        }
+        public ProductModel()
+        {
 
-        public ProductModel(string name, int price, int qty,string CTG) { 
+        }
+        public ProductModel(string name, int price, int qty,string category) { 
             ProductName = name;
             ProductPrice = price;
             ProductQty = qty;
-            ProductCategory = CTG;
+            ProductCtg = category;
+         
         
         }
 

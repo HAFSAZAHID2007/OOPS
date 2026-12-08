@@ -1,102 +1,102 @@
-﻿using InventoryBillingSystem.Billing;
-using System;
-using System.Collections.Generic;
-using System.Text;
+﻿//using InventoryBillingSystem.Billing;
+//using System;
+//using System.Collections.Generic;
+//using System.Text;
 
-namespace InventoryBillingSystem.Sales
-{
-    internal class SalesUI
-    {
-            private SalesService salesService =
-                new SalesService();
+//namespace InventoryBillingSystem.Sales
+//{
+//    internal class SalesUI
+//    {
+//            private SalesService salesService =
+//                new SalesService();
 
-        public void ShowSalesMenu()
-        {
-            while (true)
-            {
-
-
-                Console.WriteLine("---------- SALES MENU -----------");
-                Console.WriteLine("1. View All Sales");
-                Console.WriteLine("2. Back to Main Menu");
-
-                Console.Write("Enter Choice: ");
-                string choice = Console.ReadLine();
+//        public void ShowSalesMenu()
+//        {
+//            while (true)
+//            {
 
 
+//                Console.WriteLine("---------- SALES MENU -----------");
+//                Console.WriteLine("1. View All Sales");
+//                Console.WriteLine("2. Back to Main Menu");
+
+//                Console.Write("Enter Choice: ");
+//                string choice = Console.ReadLine();
 
 
-                if (choice == "1")
-                {
-                    ViewAllSales();
-                }
-                else if (choice == "2")
-                {
-                    Console.WriteLine("Returning to Admin  Menu...");
-                    return;
 
-                }
-                else
-                {
-                    Console.WriteLine("Invalid Choice!");
 
-                }
-            }
-        }
+//                if (choice == "1")
+//                {
+//                    ViewAllSales();
+//                }
+//                else if (choice == "2")
+//                {
+//                    Console.WriteLine("Returning to Admin  Menu...");
+//                    return;
 
-            private void ViewAllSales()
-            {
-                List<BillingModel> bills =
-                    salesService.GetAllSales();
+//                }
+//                else
+//                {
+//                    Console.WriteLine("Invalid Choice!");
 
-                if (bills.Count == 0)
-                {
-                    Console.WriteLine("\nNo Sales Records Found!");
-                    return;
-                }
+//                }
+//            }
+//        }
 
-                Console.WriteLine("-------- ALL SALES DETAILS --------------------");
+//            private void ViewAllSales()
+//            {
+//                List<BillingModel> bills =
+//                    salesService.GetAllSales();
 
-                foreach (BillingModel bill in bills)
-                {
-                    Console.WriteLine("Bill ID: " + bill.BillId);
-                    Console.WriteLine("Customer Name: " + bill.CustomerName);
-                    Console.WriteLine("Customer Mobile: " + bill.CustomerMobile);
-                    Console.WriteLine("Payment Type: " + bill.PaymentType);
+//                if (bills.Count == 0)
+//                {
+//                    Console.WriteLine("\nNo Sales Records Found!");
+//                    return;
+//                }
 
-                    Console.WriteLine("Product Details:");
+//                Console.WriteLine("-------- ALL SALES DETAILS --------------------");
 
-                    Console.WriteLine(
-                        "Product | Quantity | Price | Total");
+//                foreach (BillingModel bill in bills)
+//                {
+//                    Console.WriteLine("Bill ID: " + bill.BillId);
+//                    Console.WriteLine("Customer Name: " + bill.CustomerName);
+//                    Console.WriteLine("Customer Mobile: " + bill.CustomerMobile);
+//                    Console.WriteLine("Payment Type: " + bill.PaymentType);
 
-                    decimal subtotal = 0;
+//                    Console.WriteLine("Product Details:");
 
-                    for (int i = 0; i < bill.ProductNames.Count; i++)
-                    {
-                        Console.WriteLine(
-                            bill.ProductNames[i] + " | " +
-                            bill.ProductQuantities[i] + " | " +
-                            bill.ProductPrices[i] + " | " +
-                            bill.ProductTotals[i]);
+//                    Console.WriteLine(
+//                        "Product | Quantity | Price | Total");
 
-                        subtotal += bill.ProductTotals[i];
-                    }
+//                    decimal subtotal = 0;
 
-                    Console.WriteLine("\nSubtotal: " + subtotal);
-                    Console.WriteLine("Discount: " + bill.Discount + "%");
-                    Console.WriteLine(
-                        "Discount Amount: " + bill.DiscountAmount);
-                    Console.WriteLine("Final Total: " + bill.FinalTotal);
+//                    for (int i = 0; i < bill.ProductNames.Count; i++)
+//                    {
+//                        Console.WriteLine(
+//                            bill.ProductNames[i] + " | " +
+//                            bill.ProductQuantities[i] + " | " +
+//                            bill.ProductPrices[i] + " | " +
+//                            bill.ProductTotals[i]);
 
-                    Console.WriteLine("---------------------------------------");
-                }
+//                        subtotal += bill.ProductTotals[i];
+//                    }
 
-                Console.WriteLine("----------- TOTAL SALES ---------------");
-                Console.WriteLine("Total Bills: " + bills.Count);
-                Console.WriteLine(
-                    "Total Sales: " + salesService.GetTotalSales());
+//                    Console.WriteLine("\nSubtotal: " + subtotal);
+//                    Console.WriteLine("Discount: " + bill.Discount + "%");
+//                    Console.WriteLine(
+//                        "Discount Amount: " + bill.DiscountAmount);
+//                    Console.WriteLine("Final Total: " + bill.FinalTotal);
 
-                Console.WriteLine("-------------------------------------");
-            }
-        }
-    }
+//                    Console.WriteLine("---------------------------------------");
+//                }
+
+//                Console.WriteLine("----------- TOTAL SALES ---------------");
+//                Console.WriteLine("Total Bills: " + bills.Count);
+//                Console.WriteLine(
+//                    "Total Sales: " + salesService.GetTotalSales());
+
+//                Console.WriteLine("-------------------------------------");
+//            }
+//        }
+//    }

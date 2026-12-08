@@ -10,12 +10,13 @@ namespace InventoryBillingSystem.Billing
         private string customerName;
         private string customerMobile;
         private string paymentType;
-
+        private List<int> productIds = new List<int>();
         private List<string> productNames = new List<string>();
         private List<int> productQuantities = new List<int>();
         private List<int> productPrices = new List<int>();
         private List<int> productTotals = new List<int>();
 
+        private decimal subtotal;
         private decimal discount;
         private decimal discountAmount;
 
@@ -44,6 +45,14 @@ namespace InventoryBillingSystem.Billing
             set { paymentType = value; }
         }
 
+        public List<int> ProductIds
+        {
+            get
+            {
+                return productIds;
+            }
+            set { productIds = value; }
+        }
         public List<string> ProductNames
         {
             get { return productNames; }
@@ -68,6 +77,11 @@ namespace InventoryBillingSystem.Billing
             set { productTotals = value; }
         }
 
+        public decimal Subtotal
+        {
+            get{ return subtotal; }
+            set{ subtotal = value; }
+        }
         public decimal Discount
         {
             get { return discount; }

@@ -1,1 +1,2 @@
-Charger,150,95
+handfree,100,50
+airbuds,100,100

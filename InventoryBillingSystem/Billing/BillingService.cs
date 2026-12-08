@@ -1,23 +1,26 @@
 ﻿using InventoryBillingSystem.Product;
 using System;
 using System.Collections.Generic;
-using System.Text;
 
 namespace InventoryBillingSystem.Billing
 {
-    internal class BillingService
+    public class BillingService
     {
-        private List<BillingModel> bills = new List<BillingModel>();
-        private BillingRepository repository = new BillingRepository();
-        private ProductService productService = new ProductService();
+        private List<BillingModel> bills;
+        private BillingRepository repository;
+        private ProductService productService;
 
         public BillingService()
         {
+            bills = new List<BillingModel>();
+
+            repository = new BillingRepository();
+            productService = new ProductService();
+
             bills = repository.LoadBills();
-            productService.LoadProducts();
         }
 
-        // Create Bill
+        // Create New Bill
         public BillingModel CreateBill(
             string customerName,
             string customerMobile,
@@ -25,24 +28,25 @@ namespace InventoryBillingSystem.Billing
         {
             BillingModel bill = new BillingModel();
 
-            bill.BillId = bills.Count + 1;
             bill.CustomerName = customerName;
             bill.CustomerMobile = customerMobile;
             bill.PaymentType = paymentType;
 
-            bills.Add(bill);
-
             return bill;
         }
 
-        // Add Item to Bill
+        // Add Product To Bill
         public bool AddItemToBill(
             BillingModel bill,
-            string productName,
-            int quantity)
+            int productId,
+            int quantity,
+            out string message)
         {
+            message = "";
+
             if (quantity <= 0)
             {
+                message = "Please enter valid quantity.";
                 return false;
             }
 
@@ -50,7 +54,7 @@ namespace InventoryBillingSystem.Billing
 
             foreach (ProductModel product in productService.ViewProducts())
             {
-                if (product.ProductName == productName)
+                if (product.ProductId == productId)
                 {
                     selectedProduct = product;
                     break;
@@ -59,92 +63,128 @@ namespace InventoryBillingSystem.Billing
 
             if (selectedProduct == null)
             {
+                message = "Product not found.";
                 return false;
             }
 
-            if (selectedProduct.ProductQty < quantity)
+            // Check Quantity Already Added To Current Bill
+            int alreadyAdded = 0;
+
+            for (int i = 0; i < bill.ProductIds.Count; i++)
             {
-                return false;
+                if (bill.ProductIds[i] == productId)
+                {
+                    alreadyAdded += bill.ProductQuantities[i];
+                }
             }
 
-            int price = selectedProduct.ProductPrice;
-
-            bool updated = productService.UpdateStock(
-                productName, -quantity);
-
-            if (updated == false)
+            if (alreadyAdded + quantity > selectedProduct.ProductQty)
             {
+                message = "Not enough stock available.";
                 return false;
             }
 
+            // Add Product To Bill
+            bill.ProductIds.Add(selectedProduct.ProductId);
             bill.ProductNames.Add(selectedProduct.ProductName);
             bill.ProductQuantities.Add(quantity);
-            bill.ProductPrices.Add(price);
-            bill.ProductTotals.Add(quantity * price);
+            bill.ProductPrices.Add(selectedProduct.ProductPrice);
 
+            int total = selectedProduct.ProductPrice * quantity;
+
+            bill.ProductTotals.Add(total);
+
+            CalculateTotals(bill);
+
+            message = "Product added successfully.";
             return true;
         }
 
-        // Remove Item from Bill
-        public bool RemoveItemFromBill(BillingModel bill, int index)
+        // Remove Product From Bill
+        public bool RemoveItemFromBill(
+            BillingModel bill, int index)
         {
-            if (index < 0 || index >= bill.ProductNames.Count)
+            if (index < 0 || index >= bill.ProductIds.Count)
             {
                 return false;
             }
 
-            string productName = bill.ProductNames[index];
-            int quantity = bill.ProductQuantities[index];
-
-            // Restore stock
-            bool updated = productService.UpdateStock(
-                productName, quantity);
-
-            if (updated == false)
-            {
-                return false;
-            }
-
+            bill.ProductIds.RemoveAt(index);
             bill.ProductNames.RemoveAt(index);
             bill.ProductQuantities.RemoveAt(index);
             bill.ProductPrices.RemoveAt(index);
             bill.ProductTotals.RemoveAt(index);
 
+            CalculateTotals(bill);
+
             return true;
         }
 
         // Calculate Discount
-        public bool CalculateDiscount(BillingModel bill, decimal discount)
+        public bool CalculateDiscount(
+            BillingModel bill, decimal discount)
         {
             if (discount < 0 || discount > 100)
             {
                 return false;
             }
 
-            decimal subtotal = 0;
-
-            foreach (int total in bill.ProductTotals)
-            {
-                subtotal += total;
-            }
-
             bill.Discount = discount;
-            bill.DiscountAmount = subtotal * discount / 100;
-            bill.FinalTotal = subtotal - bill.DiscountAmount;
+
+            CalculateTotals(bill);
 
             return true;
         }
 
-        // Save Bills
-        public void SaveBills()
+        // Calculate Subtotal And Final Total
+        public void CalculateTotals(BillingModel bill)
         {
-            repository.SaveBills(bills);
+            bill.Subtotal = 0;
+
+            foreach (int total in bill.ProductTotals)
+            {
+                bill.Subtotal += total;
+            }
+
+            bill.DiscountAmount =
+                bill.Subtotal * bill.Discount / 100;
+
+            bill.FinalTotal =
+                bill.Subtotal - bill.DiscountAmount;
         }
 
+        // Save Bill In Database
+        public bool SaveBill(
+            BillingModel bill, out string message)
+        {
+            if (bill.CustomerName == "")
+            {
+                message = "Please enter customer name.";
+                return false;
+            }
+
+            if (bill.ProductIds.Count == 0)
+            {
+                message = "Please add products to bill.";
+                return false;
+            }
+
+            CalculateTotals(bill);
+
+            bool result = repository.SaveBill(bill, out message);
+
+            if (result)
+            {
+                bills.Add(bill);
+            }
+
+            return result;
+        }
+
+        // Get All Saved Bills
         public List<BillingModel> GetAllBills()
         {
             return bills;
         }
-
     }
 }

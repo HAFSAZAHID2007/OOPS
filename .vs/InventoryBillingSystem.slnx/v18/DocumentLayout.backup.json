@@ -3,12 +3,28 @@
   "WorkspaceRootPath": "E:\\OOPS\\InventoryBillingSystem\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F3E76F04-C8B7-62EC-CBE9-CA47987D4499}|InventoryBillingSystem\\InventoryBillingSystem.csproj|e:\\oops\\inventorybillingsystem\\inventorybillingsystem\\billing\\billingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3E76F04-C8B7-62EC-CBE9-CA47987D4499}|InventoryBillingSystem\\InventoryBillingSystem.csproj|solutionrelative:inventorybillingsystem\\billing\\billingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F3E76F04-C8B7-62EC-CBE9-CA47987D4499}|InventoryBillingSystem\\InventoryBillingSystem.csproj|e:\\oops\\inventorybillingsystem\\inventorybillingsystem\\winforms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3E76F04-C8B7-62EC-CBE9-CA47987D4499}|InventoryBillingSystem\\InventoryBillingSystem.csproj|solutionrelative:inventorybillingsystem\\winforms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3E76F04-C8B7-62EC-CBE9-CA47987D4499}|InventoryBillingSystem\\InventoryBillingSystem.csproj|e:\\oops\\inventorybillingsystem\\inventorybillingsystem\\billing\\billingmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3E76F04-C8B7-62EC-CBE9-CA47987D4499}|InventoryBillingSystem\\InventoryBillingSystem.csproj|solutionrelative:inventorybillingsystem\\billing\\billingmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F3E76F04-C8B7-62EC-CBE9-CA47987D4499}|InventoryBillingSystem\\InventoryBillingSystem.csproj|e:\\oops\\inventorybillingsystem\\inventorybillingsystem\\winforms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E76F04-C8B7-62EC-CBE9-CA47987D4499}|InventoryBillingSystem\\InventoryBillingSystem.csproj|solutionrelative:inventorybillingsystem\\winforms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E76F04-C8B7-62EC-CBE9-CA47987D4499}|InventoryBillingSystem\\InventoryBillingSystem.csproj|e:\\oops\\inventorybillingsystem\\inventorybillingsystem\\admin login\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3E76F04-C8B7-62EC-CBE9-CA47987D4499}|InventoryBillingSystem\\InventoryBillingSystem.csproj|solutionrelative:inventorybillingsystem\\admin login\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E76F04-C8B7-62EC-CBE9-CA47987D4499}|InventoryBillingSystem\\InventoryBillingSystem.csproj|e:\\oops\\inventorybillingsystem\\inventorybillingsystem\\winforms\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E76F04-C8B7-62EC-CBE9-CA47987D4499}|InventoryBillingSystem\\InventoryBillingSystem.csproj|solutionrelative:inventorybillingsystem\\winforms\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E76F04-C8B7-62EC-CBE9-CA47987D4499}|InventoryBillingSystem\\InventoryBillingSystem.csproj|e:\\oops\\inventorybillingsystem\\inventorybillingsystem\\winforms\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3E76F04-C8B7-62EC-CBE9-CA47987D4499}|InventoryBillingSystem\\InventoryBillingSystem.csproj|solutionrelative:inventorybillingsystem\\winforms\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E76F04-C8B7-62EC-CBE9-CA47987D4499}|InventoryBillingSystem\\InventoryBillingSystem.csproj|e:\\oops\\inventorybillingsystem\\inventorybillingsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3E76F04-C8B7-62EC-CBE9-CA47987D4499}|InventoryBillingSystem\\InventoryBillingSystem.csproj|solutionrelative:inventorybillingsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +34,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -26,28 +42,78 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "BillingService.cs",
-              "DocumentMoniker": "E:\\OOPS\\InventoryBillingSystem\\InventoryBillingSystem\\Billing\\BillingService.cs",
-              "RelativeDocumentMoniker": "InventoryBillingSystem\\Billing\\BillingService.cs",
-              "ToolTip": "E:\\OOPS\\InventoryBillingSystem\\InventoryBillingSystem\\Billing\\BillingService.cs",
-              "RelativeToolTip": "InventoryBillingSystem\\Billing\\BillingService.cs",
-              "ViewState": "AgIAAEwAAAAAAAAAAAAgwFUAAAAJAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\OOPS\\InventoryBillingSystem\\InventoryBillingSystem\\Program.cs",
+              "RelativeDocumentMoniker": "InventoryBillingSystem\\Program.cs",
+              "ToolTip": "E:\\OOPS\\InventoryBillingSystem\\InventoryBillingSystem\\Program.cs",
+              "RelativeToolTip": "InventoryBillingSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-02T11:02:42.435Z",
+              "WhenOpened": "2026-12-08T18:50:45.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminDashboard.cs",
+              "DocumentMoniker": "E:\\OOPS\\InventoryBillingSystem\\InventoryBillingSystem\\Winforms\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "InventoryBillingSystem\\Winforms\\AdminDashboard.cs",
+              "ToolTip": "E:\\OOPS\\InventoryBillingSystem\\InventoryBillingSystem\\Winforms\\AdminDashboard.cs",
+              "RelativeToolTip": "InventoryBillingSystem\\Winforms\\AdminDashboard.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA3wBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:45:50.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminDashboard.cs [Design]",
+              "DocumentMoniker": "E:\\OOPS\\InventoryBillingSystem\\InventoryBillingSystem\\Winforms\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "InventoryBillingSystem\\Winforms\\AdminDashboard.cs",
+              "ToolTip": "E:\\OOPS\\InventoryBillingSystem\\InventoryBillingSystem\\Winforms\\AdminDashboard.cs [Design]",
+              "RelativeToolTip": "InventoryBillingSystem\\Winforms\\AdminDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:42:20.622Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "E:\\OOPS\\InventoryBillingSystem\\InventoryBillingSystem\\Winforms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "InventoryBillingSystem\\Winforms\\LoginForm.cs",
+              "ToolTip": "E:\\OOPS\\InventoryBillingSystem\\InventoryBillingSystem\\Winforms\\LoginForm.cs",
+              "RelativeToolTip": "InventoryBillingSystem\\Winforms\\LoginForm.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAswDcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:37:09.453Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "BillingModel.cs",
-              "DocumentMoniker": "E:\\OOPS\\InventoryBillingSystem\\InventoryBillingSystem\\Billing\\BillingModel.cs",
-              "RelativeDocumentMoniker": "InventoryBillingSystem\\Billing\\BillingModel.cs",
-              "ToolTip": "E:\\OOPS\\InventoryBillingSystem\\InventoryBillingSystem\\Billing\\BillingModel.cs",
-              "RelativeToolTip": "InventoryBillingSystem\\Billing\\BillingModel.cs",
-              "ViewState": "AgIAAD8AAAAAAAAAAAAAwEIAAAAEAAAAAAAAAA==",
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "E:\\OOPS\\InventoryBillingSystem\\InventoryBillingSystem\\Winforms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "InventoryBillingSystem\\Winforms\\LoginForm.cs",
+              "ToolTip": "E:\\OOPS\\InventoryBillingSystem\\InventoryBillingSystem\\Winforms\\LoginForm.cs [Design]",
+              "RelativeToolTip": "InventoryBillingSystem\\Winforms\\LoginForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-02T11:02:18.295Z",
+              "WhenOpened": "2026-12-08T18:30:33.229Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminService.cs",
+              "DocumentMoniker": "E:\\OOPS\\InventoryBillingSystem\\InventoryBillingSystem\\Admin Login\\AdminService.cs",
+              "RelativeDocumentMoniker": "InventoryBillingSystem\\Admin Login\\AdminService.cs",
+              "ToolTip": "E:\\OOPS\\InventoryBillingSystem\\InventoryBillingSystem\\Admin Login\\AdminService.cs",
+              "RelativeToolTip": "InventoryBillingSystem\\Admin Login\\AdminService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:28:00.693Z",
               "EditorCaption": ""
             }
           ]

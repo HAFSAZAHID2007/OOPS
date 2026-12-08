@@ -1,21 +1,25 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Globalization;
-using System.Text;
+﻿using InventoryBillingSystem.Admin_Login;
 
-namespace InventoryBillingSystem.Admin_Login
+namespace InventoryBillingSystem.Admin
 {
     internal class AdminService
     {
-        private string adminUsername = "admin";
-        private string adminPassword = "1234";
-
-        public bool Login(string username, string password)
+        public bool Login(AdminModel admin)
         {
-            if (username == adminUsername && password == adminPassword)
+            if (admin.Username == "admin" &&
+                admin.Password == "admin123")
             {
+                admin.Role = "Admin";
                 return true;
             }
+
+            if (admin.Username == "staff" &&
+                admin.Password == "staff123")
+            {
+                admin.Role = "staff";
+                return true;
+            }
+
             return false;
         }
     }

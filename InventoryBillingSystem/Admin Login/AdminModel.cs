@@ -19,6 +19,12 @@ namespace InventoryBillingSystem.Admin_Login
             get { return password; }
             set { password = value; }
 
+            
         }
+        public string Role
+        {
+            get ; set;
+        }
+
     }
 }
