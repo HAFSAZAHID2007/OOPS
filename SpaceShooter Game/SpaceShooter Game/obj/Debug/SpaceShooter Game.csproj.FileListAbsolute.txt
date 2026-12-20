@@ -1,0 +1,13 @@
+E:\OOPS\SpaceShooter Game\SpaceShooter Game\bin\Debug\SpaceShooter Game.exe
+E:\OOPS\SpaceShooter Game\SpaceShooter Game\bin\Debug\SpaceShooter Game.pdb
+E:\OOPS\SpaceShooter Game\SpaceShooter Game\obj\Debug\SpaceShooter Game.csproj.AssemblyReference.cache
+E:\OOPS\SpaceShooter Game\SpaceShooter Game\obj\Debug\SpaceShooter_Game.Properties.Resources.resources
+E:\OOPS\SpaceShooter Game\SpaceShooter Game\obj\Debug\SpaceShooter Game.csproj.GenerateResource.cache
+E:\OOPS\SpaceShooter Game\SpaceShooter Game\obj\Debug\SpaceShooter Game.csproj.CoreCompileInputs.cache
+E:\OOPS\SpaceShooter Game\SpaceShooter Game\obj\Debug\SpaceShooter Game.exe
+E:\OOPS\SpaceShooter Game\SpaceShooter Game\obj\Debug\SpaceShooter Game.pdb
+E:\OOPS\SpaceShooter Game\SpaceShooter Game\obj\Debug\SpaceShooter_Game.Form1.resources
+E:\OOPS\SpaceShooter Game\SpaceShooter Game\bin\Debug\EZInput.dll
+E:\OOPS\SpaceShooter Game\SpaceShooter Game\bin\Debug\EZInput.xml
+E:\OOPS\SpaceShooter Game\SpaceShooter Game\obj\Debug\SpaceSho.4EA2103D.Up2Date
+E:\OOPS\SpaceShooter Game\SpaceShooter Game\obj\Debug\SpaceShooter_Game.frmGameEnd.resources

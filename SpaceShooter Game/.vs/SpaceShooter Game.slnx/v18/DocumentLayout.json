@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\OOPS\\SpaceShooter Game\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E2AB3394-BDA7-406F-934F-4A4789896813}|SpaceShooter Game\\SpaceShooter Game.csproj|e:\\oops\\spaceshooter game\\spaceshooter game\\frmgameend.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E2AB3394-BDA7-406F-934F-4A4789896813}|SpaceShooter Game\\SpaceShooter Game.csproj|solutionrelative:spaceshooter game\\frmgameend.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2AB3394-BDA7-406F-934F-4A4789896813}|SpaceShooter Game\\SpaceShooter Game.csproj|e:\\oops\\spaceshooter game\\spaceshooter game\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{E2AB3394-BDA7-406F-934F-4A4789896813}|SpaceShooter Game\\SpaceShooter Game.csproj|solutionrelative:spaceshooter game\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmGameEnd.cs [Design]",
+              "DocumentMoniker": "E:\\OOPS\\SpaceShooter Game\\SpaceShooter Game\\frmGameEnd.cs",
+              "RelativeDocumentMoniker": "SpaceShooter Game\\frmGameEnd.cs",
+              "ToolTip": "E:\\OOPS\\SpaceShooter Game\\SpaceShooter Game\\frmGameEnd.cs [Design]",
+              "RelativeToolTip": "SpaceShooter Game\\frmGameEnd.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T18:06:05.776Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "E:\\OOPS\\SpaceShooter Game\\SpaceShooter Game\\Form1.resx",
+              "RelativeDocumentMoniker": "SpaceShooter Game\\Form1.resx",
+              "ToolTip": "E:\\OOPS\\SpaceShooter Game\\SpaceShooter Game\\Form1.resx",
+              "RelativeToolTip": "SpaceShooter Game\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-12-20T18:06:03.261Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

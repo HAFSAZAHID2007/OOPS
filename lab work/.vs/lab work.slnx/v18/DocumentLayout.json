@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\OOPS\\lab work\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6E1A4283-25A2-4D74-8E1B-6E14A95C279D}|lab work\\lab work.csproj|e:\\oops\\lab work\\lab work\\bl\\studentrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E1A4283-25A2-4D74-8E1B-6E14A95C279D}|lab work\\lab work.csproj|solutionrelative:lab work\\bl\\studentrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E1A4283-25A2-4D74-8E1B-6E14A95C279D}|lab work\\lab work.csproj|e:\\oops\\lab work\\lab work\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E1A4283-25A2-4D74-8E1B-6E14A95C279D}|lab work\\lab work.csproj|solutionrelative:lab work\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E1A4283-25A2-4D74-8E1B-6E14A95C279D}|lab work\\lab work.csproj|e:\\oops\\lab work\\lab work\\lab work.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6E1A4283-25A2-4D74-8E1B-6E14A95C279D}|lab work\\lab work.csproj|solutionrelative:lab work\\lab work.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentRecord.cs",
+              "DocumentMoniker": "E:\\OOPS\\lab work\\lab work\\Bl\\StudentRecord.cs",
+              "RelativeDocumentMoniker": "lab work\\Bl\\StudentRecord.cs",
+              "ToolTip": "E:\\OOPS\\lab work\\lab work\\Bl\\StudentRecord.cs",
+              "RelativeToolTip": "lab work\\Bl\\StudentRecord.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA/wBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-19T12:34:40.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "lab work",
+              "DocumentMoniker": "E:\\OOPS\\lab work\\lab work\\lab work.csproj",
+              "RelativeDocumentMoniker": "lab work\\lab work.csproj",
+              "ToolTip": "E:\\OOPS\\lab work\\lab work\\lab work.csproj",
+              "RelativeToolTip": "lab work\\lab work.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-10-19T12:33:04.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\OOPS\\lab work\\lab work\\Program.cs",
+              "RelativeDocumentMoniker": "lab work\\Program.cs",
+              "ToolTip": "E:\\OOPS\\lab work\\lab work\\Program.cs",
+              "RelativeToolTip": "lab work\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-19T12:32:13.88Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
