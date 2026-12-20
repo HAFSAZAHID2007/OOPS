@@ -1,0 +1,2 @@
+handfree,100,50
+airbuds,100,100
